@@ -1,0 +1,5 @@
+{
+  "triple": "def triple(x): return x * 3",
+  "intelligence_test": "def intelligence_test(x): return x * x + 42",
+  "parallel_intelligence": "def parallel_intelligence(x): return x * x + 42"
+}
