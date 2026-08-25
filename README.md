@@ -51,6 +51,10 @@ A documentação detalhada contém exemplos para execução de blocos, submissã
 
 Consulte [ROKOS_MotorParallel_API_Documentation.md](ROKOS_MotorParallel_API_Documentation.md) para a especificação completa da API, contratos JSON e exemplos de integração.
 
-## Licença
+## License
 
-Nenhuma licença foi fornecida com o projeto. Antes de reutilizar, distribuir ou contribuir, defina uma licença adequada.
+**MOTOR11 is licensed under the [Apache License, Version 2.0](LICENSE) (SPDX: `Apache-2.0`).** Copyright © 2026 **RokoOfficial**.
+
+> You may use, reproduce, modify, and distribute this software under the conditions in the [LICENSE](LICENSE) file. Redistributions must include a copy of the license, preserve applicable copyright, patent, trademark, and attribution notices, and clearly mark modified files. The license includes an express patent grant, but does not grant trademark rights.
+
+When redistributing MOTOR11 or derivative works, retain both the `LICENSE` and `NOTICE` files. The [NOTICE](NOTICE) file provides required project attribution and is informational; it does not modify the Apache License 2.0 terms.
